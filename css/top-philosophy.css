@@ -1,0 +1,54 @@
+/* ========================================
+   医院理念（Philosophy）／院長メッセージ（Doctor Message）
+   ※ 580px の固定高さ。767px 以下は高さ自動
+======================================== */
+.top-philosophy {position:relative;overflow:hidden;height:580px;box-sizing:border-box;padding:60px 20px 32px;background:linear-gradient(180deg,#f2f0e8 0px,#ffffff 340px,#ffffff 100%);font-family:"Noto Sans JP",sans-serif;}
+.top-philosophy__inner {position:relative;display:flex;flex-wrap:wrap;gap:40px;align-items:stretch;max-width:1120px;height:100%;margin:0 auto;}
+.top-philosophy__text {position:relative;display:flex;flex-direction:column;justify-content:center;flex:1 1 420px;min-width:0;}
+.top-philosophy__head {position:relative;margin-bottom:8px;}
+.top-philosophy__text .top-philosophy__label {position:absolute;left:33px;top:-28px;z-index:0;margin:0;font-family:"Noto Serif JP",serif;font-size:55px;font-weight:700;line-height:1;letter-spacing:.04em;white-space:nowrap;pointer-events:none;color:#A8B2C32E;}
+.top-philosophy__title {position:relative;z-index:1;width:113px;height:68px;margin:0;padding:0;border:0;background:none;color:#455A7A;font-family:"Noto Serif JP",serif;font-size:50px;font-weight:700;letter-spacing:.08em;line-height:1.3;text-align:left;}
+.top-philosophy__title::before,.top-philosophy__title::after {content:none;display:none;}
+.top-philosophy__text p {margin:0 0 6px;color:#333;font-size:16px;line-height:1.75;}
+.top-philosophy__text .top-philosophy__catch {margin:0 0 10px;color:#0b2144;font-family:"Noto Serif JP",serif;font-size:30px;font-weight:700;line-height:1.6;}
+.top-philosophy__text p:nth-of-type(4) {margin-bottom:12px;}
+.top-philosophy__link {display:inline-flex;align-self:flex-start;gap:13px;align-items:center;justify-content:space-between;box-sizing:border-box;width:257px;height:40px;padding:0 22px;border:1px solid #b18a46;background:#0b2144;color:#fff;font-size:14px;text-decoration:none;}
+.top-philosophy__link:hover {opacity:.85;color:#fff;}
+.top-philosophy__photo {position:relative;flex:0 0 448px;width:441px;height:100%;min-width:0;margin:0;}
+.top-philosophy__photo img {position:absolute;left:9px;top:4px;width:calc(100% - 10px);height:calc(100% - 10px);object-fit:cover;object-position:38% center;border:1px solid #e0d4bf;box-shadow:10px 10px 0 #efede6;}
+
+.top-dmsg {position:relative;overflow:hidden;height:580px;box-sizing:border-box;padding:40px 20px;background:linear-gradient(180deg,#ffffff 0px,#ffffff calc(100% - 340px),#f2f0e8 100%);font-family:"Noto Sans JP",sans-serif;}
+.top-dmsg__inner {position:relative;display:flex;flex-wrap:wrap;gap:40px;align-items:stretch;max-width:1120px;height:100%;margin:0 auto;}
+.top-dmsg__photo {position:relative;flex:0 0 448px;height:100%;min-width:0;margin:0;}
+.top-dmsg__photo img {position:absolute;left:10px;top:0;width:calc(100% - 10px);height:calc(100% - 10px);object-fit:cover;object-position:center top;border:1px solid #e0d4bf;box-shadow:-10px 10px 0 #e1eef6;}
+.top-dmsg__text {display:flex;flex-direction:column;justify-content:center;flex:1 1 420px;min-width:0;}
+.top-dmsg__head {position:relative;width:510px;height:64px;}
+.top-dmsg__label {position:absolute;left:127px;top:23px;z-index:0;margin:0;font-family:"Noto Serif JP",serif;font-size:60px;font-weight:700;line-height:1;letter-spacing:.04em;white-space:nowrap;pointer-events:none;color:#A8B2C32E;}
+.top-dmsg__text .top-dmsg__name {position:relative;z-index:1;margin:0 0 8px;color:#0b2144;font-family:"Noto Serif JP",serif;font-size:40px;font-weight:700;line-height:1.6;}
+.top-dmsg__name span {margin-right:.6em;font-size:14px;font-weight:500;}
+.top-dmsg__text .top-dmsg__body {margin:0 0 14px;color:#333;font-size:16px;line-height:1.9;text-align:left;}
+.top-dmsg__career {margin:0 0 12px;border-top:1px solid #d9d2bd;}
+.top-dmsg__row {display:flex;gap:16px;padding:9px 0;border-bottom:1px solid #d9d2bd;}
+.top-dmsg__row dt {flex:0 0 150px;width:130px;height:31px;margin:0;color:#0b2144;font-size:13.5px;font-weight:700;line-height:1.7;}
+.top-dmsg__row dd {margin:0;color:#333;font-size:15px;line-height:1.7;}
+.top-dmsg__link {display:inline-flex;align-self:flex-start;gap:13px;align-items:center;justify-content:space-between;box-sizing:border-box;width:271px;height:38px;padding:0 22px;border:1px solid #b18a46;background:#0b2144;color:#fff;font-size:14px;text-decoration:none;}
+.top-dmsg__link:hover {opacity:.85;color:#fff;}
+
+@media screen and (max-width:767px) {
+  .top-philosophy {height:auto;padding:40px 18px 48px;}
+  .top-philosophy__inner {gap:28px;}
+  .top-philosophy__photo {order:-1;flex:0 0 100%;width:100%;height:300px;}
+  .top-philosophy__text .top-philosophy__label {left:6px;top:-10px;font-size:34px;}
+  .top-philosophy__title {width:auto;height:auto;font-size:34px;}
+  .top-philosophy__text .top-philosophy__catch {font-size:calc((100vw - 40px) / 19);letter-spacing:0;white-space:nowrap;}
+  .top-philosophy__link {width:100%;}
+  .top-dmsg {height:auto;padding:40px 18px 48px;}
+  .top-dmsg__inner {gap:28px;}
+  .top-dmsg__photo {flex:0 0 100%;height:320px;}
+  .top-dmsg__head {width:100%;height:52px;}
+  .top-dmsg__label {left:0;top:6px;font-size:38px;}
+  .top-dmsg__text .top-dmsg__name {font-size:30px;}
+  .top-dmsg__row {flex-wrap:wrap;}
+  .top-dmsg__row dt {flex:0 0 100%;width:auto;height:auto;}
+  .top-dmsg__link {width:100%;}
+}
